@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprar entradas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+        </div>
+        <h2>ROCK</h2>
+        <nav>
+            <div><a href="Pagina_Principal.html">Pagina Principal</a></div>
+            <div><a href="formulario.html">Comprar entradas</a></div>
+            <div><a href="informacion.html">Mas sobre conciertos</a></div>
+        </nav>
+    </header>
+    <main>
+        <h1>Compra tus entradas</h1>
+
+        <form class="formulario">
+
+            <h3>1. Elige el concierto</h3>
+
+            <label>Concierto</label>
+            <select>
+                <option>Gritando en Silencio - Sevilla - 12/12</option>
+                <option>Mala Gestion - Valencia - 20/12</option>
+                <option>Matando el Tiempo - Málaga - 10/01</option>
+                <option>Kaotiko - Bilbao - 24/01</option>
+            </select>
+
+            <label>Tipo de entrada</label>
+            <div class="opciones">
+                <label><input type="radio" name="tipo"> Pista (35 €)</label>
+                <label><input type="radio" name="tipo"> Grada (45 €)</label>
+                <label><input type="radio" name="tipo"> VIP (90 €)</label>
+            </div>
+
+            <label>Cantidad</label>
+            <select>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+            </select>
+
+            <h3>2. Tus datos</h3>
+
+            <label>Nombre</label>
+            <input type="text" placeholder="Tu nombre">
+
+            <label>Apellidos</label>
+            <input type="text" placeholder="Tus apellidos">
+
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="ejemplo@gmail.com">
+
+            <label>Teléfono</label>
+            <input type="tel" placeholder="600 000 000">
+
+            <label>Fecha de nacimiento</label>
+            <input type="date">
+
+            <h3>3. Extras</h3>
+
+            <div class="opciones">
+                <label><input type="checkbox"> Parking (10 €)</label>
+                <label><input type="checkbox"> Camiseta del concierto (20 €)</label>
+                <label><input type="checkbox"> Seguro de cancelación (5 €)</label>
+            </div>
+
+            <label>Forma de recibir las entradas</label>
+            <div class="opciones">
+                <label><input type="radio" name="envio"> Por correo electrónico</label>
+                <label><input type="radio" name="envio"> En el móvil (app)</label>
+                <label><input type="radio" name="envio"> Recoger en taquilla</label>
+            </div>
+
+            <label>Comentarios</label>
+            <textarea placeholder="¿Algo que debamos saber?"></textarea>
+
+            <label><input type="checkbox"> Acepto las condiciones de compra</label>
+
+            <button type="submit">Comprar</button>
+        </form>
+    </main>
+    <footer>
+        <p>ROCK - Pagina hecha por Alvaro - 2026</p>
+    </footer>
+</body>
+</html>
